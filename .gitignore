@@ -1,0 +1,10 @@
+node_modules/
+.env
+prayas-library.db
+node_modules/
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite
+*.sqlite3
